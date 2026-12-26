@@ -1,9 +1,53 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import { fireEvent, render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import { MemoryRouter } from 'react-router-dom';
+import { MemoryRouter, Route, Routes, useParams } from 'react-router-dom';
 import ShowcaseGallery from './ShowcaseGallery';
 import { demos } from '../demo-registry';
+
+// jsdom ships no PointerEvent, so pointer coordinates and ids would be dropped
+// and drag tests would pass on NaN deltas. Back it with MouseEvent.
+class TestPointerEvent extends MouseEvent {
+  readonly pointerId: number;
+  readonly pointerType: string;
+  readonly isPrimary: boolean;
+
+  constructor(type: string, init: PointerEventInit = {}) {
+    super(type, init);
+    this.pointerId = init.pointerId ?? 0;
+    this.pointerType = init.pointerType ?? 'mouse';
+    this.isPrimary = init.isPrimary ?? true;
+  }
+}
+
+if (typeof window.PointerEvent === 'undefined') {
+  Object.defineProperty(window, 'PointerEvent', {
+    value: TestPointerEvent,
+    writable: true,
+    configurable: true,
+  });
+  Object.defineProperty(globalThis, 'PointerEvent', {
+    value: TestPointerEvent,
+    writable: true,
+    configurable: true,
+  });
+}
+
+function RouteProbe() {
+  const { slug } = useParams();
+  return <p>Demo page: {slug}</p>;
+}
+
+function renderGalleryWithRoutes() {
+  return render(
+    <MemoryRouter initialEntries={['/']}>
+      <Routes>
+        <Route path="/" element={<ShowcaseGallery />} />
+        <Route path="/work/:slug" element={<RouteProbe />} />
+      </Routes>
+    </MemoryRouter>
+  );
+}
 
 function renderGallery() {
   return render(
@@ -100,6 +144,71 @@ describe('ShowcaseGallery', () => {
     const link = screen.getByRole('link', { name: 'Open live demo: Mono' });
     fireEvent.focus(link);
     expect(screen.getByText('Mono, 5 of 8')).toBeInTheDocument();
+  });
+
+  it('does not capture a plain press on a demo link, so the click navigates', () => {
+    renderGalleryWithRoutes();
+    const shelf = screen.getByRole('region', { name: 'Live demo showcase' });
+    const link = screen.getByRole('link', { name: 'Open live demo: Atlas' });
+    const capture = vi.fn();
+    const release = vi.fn();
+    Object.assign(shelf, {
+      setPointerCapture: capture,
+      releasePointerCapture: release,
+      hasPointerCapture: vi.fn(() => false),
+    });
+
+    fireEvent.pointerDown(link, { pointerId: 9, pointerType: 'mouse', button: 0, clientX: 119, clientY: 518 });
+    expect(capture).not.toHaveBeenCalled();
+    fireEvent.pointerUp(link, { pointerId: 9, pointerType: 'mouse', button: 0, clientX: 119, clientY: 518 });
+    expect(capture).not.toHaveBeenCalled();
+    expect(release).not.toHaveBeenCalled();
+    expect(screen.getByRole('link', { name: 'Open live demo: Atlas' })).toBeInTheDocument();
+
+    fireEvent.click(link, { button: 0 });
+    expect(screen.getByText('Demo page: atlas')).toBeInTheDocument();
+  });
+
+  it('captures the pointer only once a press on a link becomes a real drag', async () => {
+    renderGalleryWithRoutes();
+    const shelf = screen.getByRole('region', { name: 'Live demo showcase' });
+    const link = screen.getByRole('link', { name: 'Open live demo: Pulse' });
+    const capture = vi.fn();
+    const release = vi.fn();
+    let captured = false;
+    capture.mockImplementation(() => {
+      captured = true;
+    });
+    release.mockImplementation(() => {
+      captured = false;
+    });
+    Object.assign(shelf, {
+      setPointerCapture: capture,
+      releasePointerCapture: release,
+      hasPointerCapture: vi.fn(() => captured),
+    });
+
+    fireEvent.pointerDown(link, { pointerId: 4, pointerType: 'mouse', button: 0, clientX: 500, clientY: 400 });
+    expect(capture).not.toHaveBeenCalled();
+    fireEvent.pointerMove(link, { pointerId: 4, pointerType: 'mouse', clientX: 497, clientY: 400 });
+    expect(capture).not.toHaveBeenCalled();
+    expect(shelf).toHaveAttribute('data-dragging', 'false');
+
+    fireEvent.pointerMove(link, { pointerId: 4, pointerType: 'mouse', clientX: 460, clientY: 400 });
+    expect(capture).toHaveBeenCalledTimes(1);
+    expect(capture).toHaveBeenCalledWith(4);
+    expect(shelf).toHaveAttribute('data-dragging', 'true');
+
+    fireEvent.pointerUp(link, { pointerId: 4, pointerType: 'mouse', clientX: 460, clientY: 400 });
+    expect(release).toHaveBeenCalledTimes(1);
+    expect(shelf).toHaveAttribute('data-dragging', 'false');
+
+    // The trailing click from the drag release is suppressed, then links work again.
+    fireEvent.click(link, { button: 0 });
+    expect(screen.queryByText('Demo page: pulse')).not.toBeInTheDocument();
+    await new Promise((resolve) => setTimeout(resolve, 0));
+    fireEvent.click(link, { button: 0 });
+    expect(screen.getByText('Demo page: pulse')).toBeInTheDocument();
   });
 
   it('tracks a pointer drag and releases without errors or navigation', () => {

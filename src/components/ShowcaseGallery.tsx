@@ -228,14 +228,11 @@ export default function ShowcaseGallery() {
 
   const onPointerDown = (event: ReactPointerEvent<HTMLDivElement>) => {
     if (event.pointerType === 'mouse' && event.button !== 0) return;
+    // Arm tracking only. Capturing the pointer here would retarget pointerup (and
+    // the click) to the shelf, swallowing clicks on links and buttons inside a card.
     // Grabbing mid-flight freezes the shelf at its presentation value and continues from there.
     stopSpring();
     velocityRef.current = 0;
-    try {
-      event.currentTarget.setPointerCapture(event.pointerId);
-    } catch {
-      // Pointer capture can be unavailable in synthetic events; tracking still works.
-    }
     dragRef.current = {
       pointerId: event.pointerId,
       startX: event.clientX,
@@ -253,6 +250,13 @@ export default function ShowcaseGallery() {
       if (Math.abs(dx) < DRAG_THRESHOLD) return;
       drag.moved = true;
       stopSpring();
+      // Capture only once this is a real drag. Touch pointers are already
+      // implicitly captured by the browser, and events bubble to the shelf either way.
+      try {
+        event.currentTarget.setPointerCapture(event.pointerId);
+      } catch {
+        // Capture is best-effort; synthetic events and older engines may refuse it.
+      }
       // Rebase at the threshold so the shelf does not jump when the drag commits.
       drag.startX = event.clientX;
       drag.startPosition = positionRef.current;
@@ -278,8 +282,9 @@ export default function ShowcaseGallery() {
       // Ignore capture release errors.
     }
     if (!drag.moved) {
-      // A press that never became a drag still grabbed the shelf: settle it
-      // back to its active stop from wherever it was frozen, without a jump.
+      // A plain press never captured the pointer, so a link or button under it
+      // gets its click and can navigate. If the press froze a moving shelf,
+      // resume settling back to the active stop from wherever it stopped.
       goTo(activeRef.current);
       return;
     }
@@ -288,7 +293,11 @@ export default function ShowcaseGallery() {
     window.setTimeout(() => {
       suppressClickRef.current = false;
     }, 0);
-    const velocity = cancelled || reducedRef.current ? 0 : trackVelocity(drag.samples);
+    // Include the release instant so a pointer that rested before letting go
+    // has no velocity left inside the sampling window and snaps from rest.
+    const releaseTime = event.timeStamp || performance.now();
+    const samples = [...drag.samples, { position: positionRef.current, time: releaseTime }];
+    const velocity = cancelled || reducedRef.current ? 0 : trackVelocity(samples);
     settleAt(velocity);
   };
 
