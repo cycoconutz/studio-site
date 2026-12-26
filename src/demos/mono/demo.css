@@ -1,0 +1,985 @@
+.demo-mono {
+  --mo-paper: #FAFAF7;
+  --mo-ink: #111111;
+  --mo-cobalt: #1F3BFF;
+  --mo-cobalt-deep: #152CC4;
+  --mo-cobalt-light: #9BAAFF;
+  --mo-muted: #55554F;
+  --mo-line: #D6D4CC;
+  --mo-ink-soft: #2A2A26;
+  --mo-dark-muted: #BEBDB4;
+
+  position: relative;
+  min-height: 100vh;
+  overflow-x: clip;
+  background: var(--mo-paper);
+  color: var(--mo-ink);
+  font-family: 'Newsreader', Georgia, 'Times New Roman', serif;
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.demo-mono *,
+.demo-mono *::before,
+.demo-mono *::after {
+  box-sizing: border-box;
+}
+
+.demo-mono h1,
+.demo-mono h2,
+.demo-mono h3,
+.demo-mono h4,
+.demo-mono p,
+.demo-mono ul,
+.demo-mono ol,
+.demo-mono dl,
+.demo-mono dd {
+  margin: 0;
+}
+
+.demo-mono ul,
+.demo-mono ol {
+  padding: 0;
+  list-style: none;
+}
+
+.demo-mono a {
+  color: inherit;
+}
+
+.demo-mono button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+.demo-mono :focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px var(--mo-paper), 0 0 0 6px var(--mo-ink);
+  border-radius: 1px;
+}
+
+.demo-mono .mono-wrap {
+  width: 100%;
+  max-width: 1280px;
+  margin-inline: auto;
+  padding-inline: clamp(1.1rem, 4vw, 2.75rem);
+}
+
+.demo-mono .mono-section {
+  padding-block: clamp(3.25rem, 7vw, 5.5rem);
+  scroll-margin-top: 5.5rem;
+}
+
+.demo-mono .mono-kicker {
+  margin-bottom: 0.8rem;
+  color: var(--mo-cobalt);
+  font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 0.82rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.demo-mono .mono-kicker--dark {
+  color: var(--mo-cobalt-light);
+}
+
+.demo-mono .mono-section-title {
+  max-width: 20ch;
+  font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  font-size: clamp(2rem, 4.6vw, 3.5rem);
+  font-weight: 700;
+  line-height: 0.98;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+.demo-mono .mono-section-title--dark {
+  color: var(--mo-paper);
+}
+
+.demo-mono .mono-section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem 2.5rem;
+  margin-bottom: clamp(2rem, 4vw, 3rem);
+}
+
+.demo-mono .mono-section-note {
+  max-width: 24rem;
+  color: var(--mo-muted);
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+
+.demo-mono .mono-text-link {
+  font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--mo-ink);
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 0.25em;
+  transition: color 0.16s ease;
+}
+
+.demo-mono .mono-text-link:hover {
+  color: var(--mo-cobalt);
+}
+
+.demo-mono .mono-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.85rem 1.35rem;
+  border: 1.5px solid var(--mo-ink);
+  border-radius: 0;
+  background: var(--mo-ink);
+  color: var(--mo-paper);
+  font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 0.92rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  transition: background-color 0.16s ease, border-color 0.16s ease;
+}
+
+.demo-mono .mono-button:hover {
+  background: var(--mo-cobalt);
+  border-color: var(--mo-cobalt);
+  color: var(--mo-paper);
+}
+
+/* Header */
+.demo-mono .mono-header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: var(--mo-paper);
+  border-bottom: 1.5px solid var(--mo-ink);
+}
+
+.demo-mono .mono-header-inner {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas:
+    'brand cta'
+    'nav nav';
+  align-items: center;
+  gap: 0.6rem 1rem;
+  padding-block: 0.85rem 0.7rem;
+}
+
+.demo-mono .mono-brand {
+  grid-area: brand;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  justify-self: start;
+  font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 1.28rem;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.demo-mono .mono-brand-mark {
+  display: inline-block;
+  width: 0.78rem;
+  height: 0.78rem;
+  background: var(--mo-cobalt);
+}
+
+.demo-mono .mono-nav {
+  grid-area: nav;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1.2rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--mo-line);
+  font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 0.84rem;
+  font-weight: 500;
+}
+
+.demo-mono .mono-nav a {
+  text-decoration: none;
+  padding-block: 0.1rem;
+  border-bottom: 1.5px solid transparent;
+  transition: border-color 0.16s ease, color 0.16s ease;
+}
+
+.demo-mono .mono-nav a:hover {
+  border-bottom-color: var(--mo-cobalt);
+  color: var(--mo-cobalt);
+}
+
+.demo-mono .mono-header-cta {
+  grid-area: cta;
+  justify-self: end;
+  padding: 0.55rem 0.9rem;
+  background: var(--mo-cobalt);
+  color: var(--mo-paper);
+  font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  transition: background-color 0.16s ease;
+}
+
+.demo-mono .mono-header-cta:hover {
+  background: var(--mo-cobalt-deep);
+}
+
+@media (min-width: 840px) {
+  .demo-mono .mono-header-inner {
+    grid-template-columns: auto 1fr auto;
+    grid-template-areas: 'brand nav cta';
+    gap: 2rem;
+    padding-block: 0.85rem;
+  }
+
+  .demo-mono .mono-nav {
+    justify-self: center;
+    padding-top: 0;
+    border-top: 0;
+  }
+}
+
+/* Hero */
+.demo-mono .mono-hero {
+  padding-block: clamp(2.75rem, 6vw, 5rem) clamp(2.75rem, 6vw, 4.25rem);
+  border-bottom: 1.5px solid var(--mo-ink);
+}
+
+.demo-mono .mono-hero-grid {
+  display: grid;
+  gap: clamp(2.25rem, 5vw, 3.5rem);
+  align-items: end;
+}
+
+.demo-mono .mono-hero-title {
+  font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  font-size: clamp(2.85rem, 7.8vw, 6.3rem);
+  font-weight: 700;
+  line-height: 0.92;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+  margin-bottom: 1.5rem;
+}
+
+.demo-mono .mono-accent {
+  color: var(--mo-cobalt);
+}
+
+.demo-mono .mono-hero-lede {
+  max-width: 37rem;
+  color: var(--mo-ink-soft);
+  font-size: clamp(1.12rem, 1.7vw, 1.34rem);
+  line-height: 1.5;
+  margin-bottom: 1.75rem;
+}
+
+.demo-mono .mono-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.9rem 1.5rem;
+  margin-bottom: 2.2rem;
+}
+
+.demo-mono .mono-hero-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
+  gap: 0.9rem 1.5rem;
+  padding-top: 1.05rem;
+  border-top: 1.5px solid var(--mo-ink);
+}
+
+.demo-mono .mono-hero-facts dt {
+  font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--mo-muted);
+}
+
+.demo-mono .mono-hero-facts dd {
+  margin-top: 0.15rem;
+  font-size: 1.02rem;
+  line-height: 1.35;
+}
+
+.demo-mono .mono-hero-art {
+  width: 100%;
+  max-width: 26rem;
+  border: 1.5px solid var(--mo-ink);
+  box-shadow: 8px 8px 0 var(--mo-cobalt);
+}
+
+.demo-mono .mono-statement-art {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (min-width: 980px) {
+  .demo-mono .mono-hero-grid {
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+    gap: clamp(2.5rem, 5vw, 4.5rem);
+  }
+
+  .demo-mono .mono-hero-art {
+    justify-self: end;
+  }
+}
+
+/* Work */
+.demo-mono .mono-work {
+  border-bottom: 1.5px solid var(--mo-ink);
+}
+
+.demo-mono .mono-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem 1.5rem;
+  margin-bottom: 1.6rem;
+}
+
+.demo-mono .mono-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.demo-mono .mono-chip {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.4rem;
+  padding: 0.45rem 0.85rem;
+  border: 1.5px solid var(--mo-ink);
+  border-radius: 0;
+  background: transparent;
+  color: var(--mo-ink);
+  font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.2;
+  transition: background-color 0.16s ease, color 0.16s ease;
+}
+
+.demo-mono .mono-chip:hover {
+  background: var(--mo-ink);
+  color: var(--mo-paper);
+}
+
+.demo-mono .mono-chip[aria-pressed='true'] {
+  background: var(--mo-ink);
+  color: var(--mo-paper);
+}
+
+.demo-mono .mono-chip-count {
+  font-size: 0.68rem;
+  font-weight: 500;
+  opacity: 0.72;
+}
+
+.demo-mono .mono-count {
+  font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--mo-muted);
+}
+
+.demo-mono .mono-work-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.demo-mono .mono-list {
+  border-bottom: 1.5px solid var(--mo-ink);
+}
+
+.demo-mono .mono-list li {
+  border-top: 1.5px solid var(--mo-ink);
+}
+
+.demo-mono .mono-project {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 0.3rem 1rem;
+  width: 100%;
+  padding: 1.05rem 0.25rem;
+  border: 0;
+  background: transparent;
+  text-align: left;
+  transition: background-color 0.16s ease, color 0.16s ease, padding-left 0.16s ease,
+    padding-right 0.16s ease;
+}
+
+.demo-mono .mono-project:hover {
+  background: #EFEDE5;
+}
+
+.demo-mono .mono-project[aria-pressed='true'] {
+  padding-inline: 0.85rem;
+  background: var(--mo-ink);
+  color: var(--mo-paper);
+}
+
+.demo-mono .mono-project-name {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.55rem;
+  font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  font-size: clamp(1.3rem, 2.4vw, 1.8rem);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+}
+
+.demo-mono .mono-project-name::before {
+  content: '';
+  flex: none;
+  width: 0.5rem;
+  height: 0.5rem;
+  background: var(--mo-cobalt);
+  opacity: 0;
+  transition: opacity 0.16s ease;
+}
+
+.demo-mono .mono-project[aria-pressed='true'] .mono-project-name::before {
+  opacity: 1;
+}
+
+.demo-mono .mono-project-meta {
+  font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--mo-muted);
+  white-space: nowrap;
+}
+
+.demo-mono .mono-project[aria-pressed='true'] .mono-project-meta {
+  color: var(--mo-dark-muted);
+}
+
+.demo-mono .mono-preview {
+  border: 1.5px solid var(--mo-ink);
+  background: var(--mo-paper);
+}
+
+.demo-mono .mono-preview-art {
+  aspect-ratio: 4 / 3;
+  border-bottom: 1.5px solid var(--mo-ink);
+  background: var(--mo-ink);
+  overflow: hidden;
+  animation: mono-fade 0.22s ease-out;
+}
+
+.demo-mono .mono-art {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.demo-mono .mono-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.demo-mono .mono-preview-body {
+  padding: clamp(1.1rem, 2.5vw, 1.75rem);
+}
+
+.demo-mono .mono-preview-meta {
+  color: var(--mo-cobalt);
+  font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.demo-mono .mono-preview-title {
+  margin: 0.45rem 0 0.7rem;
+  font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  font-size: clamp(1.55rem, 2.8vw, 2.05rem);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+}
+
+.demo-mono .mono-preview-summary {
+  margin-bottom: 1.05rem;
+  color: var(--mo-ink-soft);
+  font-size: 1.02rem;
+  line-height: 1.55;
+}
+
+.demo-mono .mono-preview-services {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.45rem;
+}
+
+.demo-mono .mono-preview-services li {
+  padding: 0.22rem 0.5rem;
+  border: 1px solid var(--mo-line);
+  font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--mo-muted);
+}
+
+.demo-mono .mono-preview-note {
+  margin-top: 1rem;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--mo-line);
+  color: var(--mo-muted);
+  font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 0.72rem;
+  line-height: 1.4;
+}
+
+@media (min-width: 920px) {
+  .demo-mono .mono-work-grid {
+    grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+    gap: clamp(2rem, 4.5vw, 4rem);
+  }
+
+  .demo-mono .mono-preview {
+    position: sticky;
+    top: 6rem;
+  }
+}
+
+/* Case studies */
+.demo-mono .mono-cases {
+  background: var(--mo-ink);
+  color: var(--mo-paper);
+}
+
+.demo-mono .mono-cases-note {
+  max-width: 24rem;
+  color: var(--mo-dark-muted);
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+
+.demo-mono .mono-case {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.75rem;
+  padding-block: clamp(2rem, 4vw, 3rem);
+  border-top: 1px solid rgba(250, 250, 247, 0.32);
+}
+
+.demo-mono .mono-case:last-child {
+  border-bottom: 1px solid rgba(250, 250, 247, 0.32);
+}
+
+.demo-mono .mono-case-art {
+  aspect-ratio: 4 / 3;
+  margin-bottom: 1rem;
+  border: 1px solid rgba(250, 250, 247, 0.35);
+  background: var(--mo-ink);
+  overflow: hidden;
+}
+
+.demo-mono .mono-case-meta {
+  color: var(--mo-cobalt-light);
+  font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.demo-mono .mono-case-title {
+  margin: 0.45rem 0 0.7rem;
+  font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  font-size: clamp(1.5rem, 2.6vw, 2rem);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  color: var(--mo-paper);
+}
+
+.demo-mono .mono-case-badge {
+  display: inline-block;
+  padding: 0.22rem 0.5rem;
+  border: 1px solid rgba(250, 250, 247, 0.55);
+  color: var(--mo-paper);
+  font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+
+.demo-mono .mono-case-body {
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+}
+
+.demo-mono .mono-case-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.35rem;
+}
+
+.demo-mono .mono-case-label {
+  color: var(--mo-cobalt-light);
+  font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.demo-mono .mono-case-row p {
+  color: #E4E2DA;
+  font-size: 1.02rem;
+  line-height: 1.6;
+}
+
+.demo-mono .mono-case-outcome {
+  margin-bottom: 0.8rem;
+}
+
+.demo-mono .mono-metrics-title {
+  margin-bottom: 0.4rem;
+  color: var(--mo-dark-muted);
+  font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.demo-mono .mono-metrics {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.demo-mono .mono-metrics li {
+  padding-left: 0.7rem;
+  border-left: 2px solid var(--mo-cobalt);
+  color: var(--mo-paper);
+  font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 0.8rem;
+  font-weight: 500;
+  line-height: 1.45;
+}
+
+@media (min-width: 520px) {
+  .demo-mono .mono-case-row {
+    grid-template-columns: 5.5rem minmax(0, 1fr);
+    gap: 0.75rem 1.25rem;
+  }
+
+  .demo-mono .mono-case-label {
+    padding-top: 0.22rem;
+  }
+}
+
+@media (min-width: 920px) {
+  .demo-mono .mono-case {
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    gap: clamp(2rem, 5vw, 4.5rem);
+  }
+
+  .demo-mono .mono-case-aside {
+    max-width: 24rem;
+  }
+}
+
+/* About */
+.demo-mono .mono-about {
+  border-bottom: 1.5px solid var(--mo-ink);
+}
+
+.demo-mono .mono-about-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2.25rem, 5vw, 4rem);
+}
+
+.demo-mono .mono-about-lede {
+  margin-top: 1.5rem;
+  margin-bottom: 1rem;
+  color: var(--mo-ink-soft);
+  font-size: clamp(1.1rem, 1.6vw, 1.24rem);
+  line-height: 1.55;
+}
+
+.demo-mono .mono-about-text {
+  max-width: 35rem;
+  color: var(--mo-muted);
+  font-size: 1.02rem;
+  line-height: 1.6;
+}
+
+.demo-mono .mono-signature {
+  margin-top: 1.35rem;
+  font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.demo-mono .mono-demo-note {
+  max-width: 35rem;
+  margin-top: 1.5rem;
+  padding: 0.9rem 1rem;
+  border: 1.5px solid var(--mo-ink);
+  font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--mo-ink-soft);
+}
+
+.demo-mono .mono-about-figure {
+  width: 100%;
+  max-width: 20rem;
+  margin-bottom: 1.85rem;
+}
+
+.demo-mono .mono-about-photo {
+  aspect-ratio: 4 / 5;
+  border: 1.5px solid var(--mo-ink);
+  background: var(--mo-ink);
+  box-shadow: 6px 6px 0 var(--mo-cobalt);
+  overflow: hidden;
+}
+
+.demo-mono .mono-about-figure figcaption {
+  margin-top: 0.95rem;
+  color: var(--mo-muted);
+  font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  line-height: 1.45;
+  text-transform: uppercase;
+}
+
+.demo-mono .mono-side-title {
+  margin-bottom: 0.6rem;
+  font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  color: var(--mo-muted);
+}
+
+.demo-mono .mono-capabilities {
+  border-top: 1.5px solid var(--mo-ink);
+}
+
+.demo-mono .mono-capabilities li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--mo-line);
+}
+
+.demo-mono .mono-capability-name {
+  font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+}
+
+.demo-mono .mono-capability-detail {
+  color: var(--mo-muted);
+  font-size: 0.96rem;
+  line-height: 1.5;
+}
+
+.demo-mono .mono-avail {
+  margin-top: 1.25rem;
+  padding-left: 0.75rem;
+  border-left: 3px solid var(--mo-cobalt);
+  font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--mo-ink-soft);
+}
+
+@media (min-width: 920px) {
+  .demo-mono .mono-about-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+}
+
+/* Contact */
+.demo-mono .mono-contact {
+  padding-bottom: clamp(3.5rem, 7vw, 5.5rem);
+}
+
+.demo-mono .mono-contact-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: start;
+}
+
+.demo-mono .mono-contact-title {
+  max-width: 15ch;
+  margin-bottom: 1.25rem;
+  font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  font-size: clamp(2.4rem, 6vw, 4.5rem);
+  font-weight: 700;
+  line-height: 0.96;
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+
+.demo-mono .mono-contact-lede {
+  max-width: 34rem;
+  margin-bottom: 1.6rem;
+  color: var(--mo-ink-soft);
+  font-size: clamp(1.06rem, 1.5vw, 1.18rem);
+  line-height: 1.55;
+}
+
+.demo-mono .mono-email {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.55rem;
+  max-width: 100%;
+  font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  font-size: clamp(1.4rem, 3.8vw, 2.5rem);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  color: var(--mo-ink);
+  text-decoration: underline;
+  text-decoration-thickness: clamp(2px, 0.18vw, 3px);
+  text-underline-offset: 0.16em;
+  overflow-wrap: anywhere;
+  transition: color 0.16s ease;
+}
+
+.demo-mono .mono-email:hover {
+  color: var(--mo-cobalt);
+}
+
+.demo-mono .mono-contact-aside {
+  padding-top: 0.25rem;
+}
+
+.demo-mono .mono-contact-list {
+  margin-bottom: 1.4rem;
+  border-top: 1.5px solid var(--mo-ink);
+}
+
+.demo-mono .mono-contact-list li {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--mo-line);
+  color: var(--mo-ink-soft);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+@media (min-width: 920px) {
+  .demo-mono .mono-contact-grid {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  }
+
+  .demo-mono .mono-contact-aside {
+    padding-top: 2.2rem;
+  }
+}
+
+/* Footer */
+.demo-mono .mono-footer {
+  border-top: 1.5px solid var(--mo-ink);
+  padding-block: 2rem 2.5rem;
+}
+
+.demo-mono .mono-footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+}
+
+.demo-mono .mono-footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.25rem;
+  font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 0.82rem;
+  font-weight: 500;
+}
+
+.demo-mono .mono-footer-nav a {
+  text-decoration: none;
+  border-bottom: 1.5px solid transparent;
+}
+
+.demo-mono .mono-footer-nav a:hover {
+  border-bottom-color: var(--mo-cobalt);
+  color: var(--mo-cobalt);
+}
+
+.demo-mono .mono-footer-small {
+  width: 100%;
+  padding-top: 1rem;
+  border-top: 1px solid var(--mo-line);
+  color: var(--mo-muted);
+  font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 0.74rem;
+  line-height: 1.55;
+}
+
+@keyframes mono-fade {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .demo-mono *,
+  .demo-mono *::before,
+  .demo-mono *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

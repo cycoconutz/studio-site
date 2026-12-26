@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Full-stack development, designed like engineering</title>
+    <meta
+      name="description"
+      content="Independent full-stack developer for web design, website builds, dashboards, SEO optimization and AI integration. Explore eight live demos and start a project."
+    />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Full-stack development, designed like engineering" />
+    <meta
+      property="og:description"
+      content="Web design, website builds, dashboards, SEO and AI integration from one developer. Eight live demos show the range."
+    />
+    <meta property="og:image" content="%BASE_URL%og-image.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Full-stack development, designed like engineering" />
+    <meta
+      name="twitter:description"
+      content="Web design, website builds, dashboards, SEO and AI integration from one developer. Eight live demos show the range."
+    />
+    <script>
+      (function () {
+        var stored = null;
+        try {
+          stored = localStorage.getItem('studio-theme');
+        } catch (error) {
+          stored = null;
+        }
+        var theme =
+          stored === 'light' || stored === 'dark'
+            ? stored
+            : window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+              ? 'dark'
+              : 'light';
+        document.documentElement.dataset.theme = theme;
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

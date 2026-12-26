@@ -1,0 +1,650 @@
+[
+  {
+    "key": "north-supply/hero",
+    "demo": "north-supply",
+    "name": "hero",
+    "sourcePage": "https://stocksnap.io/photo/couple-camping-ZIEGKSHIRP",
+    "sourceImage": "https://cdn.stocksnap.io/img-thumbs/960w/couple-camping_ZIEGKSHIRP.jpg",
+    "title": "Couple Camping",
+    "author": "Hiking Adventures",
+    "license": "CC0",
+    "subject": "Couple sitting beside a yellow tent with green packs in an autumn meadow, warm daylight, subject centred.",
+    "crop": {
+      "width": 960,
+      "height": 600,
+      "fit": "cover",
+      "position": "centre"
+    },
+    "output": "public/photos/north-supply/hero.webp"
+  },
+  {
+    "key": "north-supply/backpacking",
+    "demo": "north-supply",
+    "name": "backpacking",
+    "sourcePage": "https://stocksnap.io/photo/man-hiking-NYAKTTKQ0L",
+    "sourceImage": "https://cdn.stocksnap.io/img-thumbs/960w/man-hiking_NYAKTTKQ0L.jpg",
+    "title": "Man Hiking",
+    "author": "Hiking Adventures",
+    "license": "CC0",
+    "subject": "Hiker with a green and orange backpack walking through open golden meadow, seen from behind, centred.",
+    "crop": {
+      "width": 720,
+      "height": 540,
+      "fit": "cover",
+      "position": "centre"
+    },
+    "output": "public/photos/north-supply/backpacking.webp"
+  },
+  {
+    "key": "north-supply/camp-coffee",
+    "demo": "north-supply",
+    "name": "camp-coffee",
+    "sourcePage": "https://stocksnap.io/photo/man-campfire-HRLU7ZESP0",
+    "sourceImage": "https://cdn.stocksnap.io/img-thumbs/960w/man-campfire_HRLU7ZESP0.jpg",
+    "title": "Man Campfire",
+    "author": "Anggoro Sakti",
+    "license": "CC0",
+    "subject": "Top-down view of hands pouring coffee from a kettle into an enamel mug beside a camp stove, centred.",
+    "crop": {
+      "width": 720,
+      "height": 540,
+      "fit": "cover",
+      "position": "centre"
+    },
+    "output": "public/photos/north-supply/camp-coffee.webp"
+  },
+  {
+    "key": "north-supply/tent-dusk",
+    "demo": "north-supply",
+    "name": "tent-dusk",
+    "sourcePage": "https://stocksnap.io/photo/camp-outdoor-AD4M0GTYS8",
+    "sourceImage": "https://cdn.stocksnap.io/img-thumbs/960w/camp-outdoor_AD4M0GTYS8.jpg",
+    "title": "Camp Outdoor",
+    "author": "Tommy Lisbin",
+    "license": "CC0",
+    "subject": "Green tent glowing beside a warm campfire among pine trees at dusk, tent left of centre.",
+    "crop": {
+      "width": 720,
+      "height": 540,
+      "fit": "cover",
+      "position": "centre"
+    },
+    "output": "public/photos/north-supply/tent-dusk.webp"
+  },
+  {
+    "key": "saffron/hero",
+    "demo": "saffron",
+    "name": "hero",
+    "sourcePage": "https://stocksnap.io/photo/rustic-pizza-F7EPDH2L1A",
+    "sourceImage": "https://cdn.stocksnap.io/img-thumbs/960w/rustic-pizza_F7EPDH2L1A.jpg",
+    "title": "Rustic Pizza",
+    "author": "Eneida Nieves",
+    "license": "CC0",
+    "subject": "Rustic pizza on a peel in front of a wood-fired oven with flames behind, centred, warm amber light.",
+    "crop": {
+      "width": 960,
+      "height": 600,
+      "fit": "cover",
+      "position": "centre"
+    },
+    "output": "public/photos/saffron/hero.webp"
+  },
+  {
+    "key": "saffron/gallery-pizza",
+    "demo": "saffron",
+    "name": "gallery-pizza",
+    "sourcePage": "https://stocksnap.io/photo/sliced-homemade-5BADCUBZS9",
+    "sourceImage": "https://cdn.stocksnap.io/img-thumbs/960w/sliced-homemade_5BADCUBZS9.jpg",
+    "title": "Sliced Homemade",
+    "author": "Snapwire",
+    "license": "CC0",
+    "subject": "Overhead sliced pizza on dark slate with a wine glass and scattered olives, centred.",
+    "crop": {
+      "width": 720,
+      "height": 540,
+      "fit": "cover",
+      "position": "centre"
+    },
+    "output": "public/photos/saffron/gallery-pizza.webp"
+  },
+  {
+    "key": "saffron/gallery-pasta",
+    "demo": "saffron",
+    "name": "gallery-pasta",
+    "sourcePage": "https://stocksnap.io/photo/food-pasta-TWXE2LW01E",
+    "sourceImage": "https://cdn.stocksnap.io/img-thumbs/960w/food-pasta_TWXE2LW01E.jpg",
+    "title": "Food Pasta",
+    "author": "Markus Spiske",
+    "license": "CC0",
+    "subject": "Bowl of spaghetti bolognese topped with parmesan on a dark table, centred.",
+    "crop": {
+      "width": 720,
+      "height": 540,
+      "fit": "cover",
+      "position": "centre"
+    },
+    "output": "public/photos/saffron/gallery-pasta.webp"
+  },
+  {
+    "key": "saffron/gallery-grill",
+    "demo": "saffron",
+    "name": "gallery-grill",
+    "sourcePage": "https://stocksnap.io/photo/barbecue-peppers-0B3MOGNELH",
+    "sourceImage": "https://cdn.stocksnap.io/img-thumbs/960w/barbecue-peppers_0B3MOGNELH.jpg",
+    "title": "Barbecue Peppers",
+    "author": "Unknown (StockSnap CC0)",
+    "license": "CC0",
+    "subject": "Charred pepper and vegetable skewers on dark stone, vertical composition centred in the crop.",
+    "crop": {
+      "width": 720,
+      "height": 540,
+      "fit": "cover",
+      "position": "centre"
+    },
+    "output": "public/photos/saffron/gallery-grill.webp"
+  },
+  {
+    "key": "saffron/gallery-dessert",
+    "demo": "saffron",
+    "name": "gallery-dessert",
+    "sourcePage": "https://stocksnap.io/photo/cake-dessert-6092Y7YOQ8",
+    "sourceImage": "https://cdn.stocksnap.io/img-thumbs/960w/cake-dessert_6092Y7YOQ8.jpg",
+    "title": "Cake Dessert",
+    "author": "Beauty and Fashion",
+    "license": "CC0",
+    "subject": "Slice of layered chocolate cake on a white plate with a gold spoon, subject right, cropped from the top.",
+    "crop": {
+      "width": 720,
+      "height": 540,
+      "fit": "cover",
+      "position": "top"
+    },
+    "output": "public/photos/saffron/gallery-dessert.webp"
+  },
+  {
+    "key": "saffron/gallery-cocktail",
+    "demo": "saffron",
+    "name": "gallery-cocktail",
+    "sourcePage": "https://stocksnap.io/photo/cocktail-glass-PAWENRFMUL",
+    "sourceImage": "https://cdn.stocksnap.io/img-thumbs/960w/cocktail-glass_PAWENRFMUL.jpg",
+    "title": "Cocktail Glass",
+    "author": "Toni Cuenca",
+    "license": "CC0",
+    "subject": "Martini glass with a lemon twist on dark wood, centred right.",
+    "crop": {
+      "width": 720,
+      "height": 540,
+      "fit": "cover",
+      "position": "centre"
+    },
+    "output": "public/photos/saffron/gallery-cocktail.webp"
+  },
+  {
+    "key": "saffron/gallery-interior",
+    "demo": "saffron",
+    "name": "gallery-interior",
+    "sourcePage": "https://stocksnap.io/photo/cafe-restaurant-HOHJK6B7TD",
+    "sourceImage": "https://cdn.stocksnap.io/img-thumbs/960w/cafe-restaurant_HOHJK6B7TD.jpg",
+    "title": "Cafe Restaurant",
+    "author": "donterase",
+    "license": "CC0",
+    "subject": "Warm wood-panelled restaurant interior with a bar and pendant lights, centred.",
+    "crop": {
+      "width": 720,
+      "height": 540,
+      "fit": "cover",
+      "position": "centre"
+    },
+    "output": "public/photos/saffron/gallery-interior.webp"
+  },
+  {
+    "key": "mono/project-1",
+    "demo": "mono",
+    "name": "project-1",
+    "sourcePage": "https://stocksnap.io/photo/architecture-building-0GZ83DHBCE",
+    "sourceImage": "https://cdn.stocksnap.io/img-thumbs/960w/architecture-building_0GZ83DHBCE.jpg",
+    "title": "Architecture Building",
+    "author": "Sawyer Bengtson",
+    "license": "CC0",
+    "subject": "Dramatic low-angle view of city skyscrapers against blue sky, high contrast editorial architecture.",
+    "crop": {
+      "width": 800,
+      "height": 600,
+      "fit": "cover",
+      "position": "centre"
+    },
+    "output": "public/photos/mono/project-1.webp"
+  },
+  {
+    "key": "mono/project-2",
+    "demo": "mono",
+    "name": "project-2",
+    "sourcePage": "https://stocksnap.io/photo/monochrome-abstract-LWFCUAOEAK",
+    "sourceImage": "https://cdn.stocksnap.io/img-thumbs/960w/monochrome-abstract_LWFCUAOEAK.jpg",
+    "title": "Monochrome Abstract",
+    "author": "Matt Bango",
+    "license": "CC0",
+    "subject": "Abstract black and white curved slats forming bold diagonal stripes, graphic and high contrast.",
+    "crop": {
+      "width": 800,
+      "height": 600,
+      "fit": "cover",
+      "position": "centre"
+    },
+    "output": "public/photos/mono/project-2.webp"
+  },
+  {
+    "key": "mono/project-3",
+    "demo": "mono",
+    "name": "project-3",
+    "sourcePage": "https://stocksnap.io/photo/wall-pictureframe-4YGK7LL2S3",
+    "sourceImage": "https://cdn.stocksnap.io/img-thumbs/960w/wall-pictureframe_4YGK7LL2S3.jpg",
+    "title": "Wall Picture frame",
+    "author": "Medhat Ayad",
+    "license": "CC0",
+    "subject": "Grid of eight framed monochrome prints on a pale gallery wall, minimal editorial layout.",
+    "crop": {
+      "width": 800,
+      "height": 600,
+      "fit": "cover",
+      "position": "centre"
+    },
+    "output": "public/photos/mono/project-3.webp"
+  },
+  {
+    "key": "mono/project-4",
+    "demo": "mono",
+    "name": "project-4",
+    "sourcePage": "https://stocksnap.io/photo/design-wireframe-20VFXOOUWG",
+    "sourceImage": "https://cdn.stocksnap.io/img-thumbs/960w/design-wireframe_20VFXOOUWG.jpg",
+    "title": "Design Wireframe",
+    "author": "FOCA Stock",
+    "license": "CC0",
+    "subject": "Wireframe sketches and a smartphone on a warm wooden desk, top-down design studio process.",
+    "crop": {
+      "width": 800,
+      "height": 600,
+      "fit": "cover",
+      "position": "centre"
+    },
+    "output": "public/photos/mono/project-4.webp"
+  },
+  {
+    "key": "mono/project-5",
+    "demo": "mono",
+    "name": "project-5",
+    "sourcePage": "https://stocksnap.io/photo/espresso-coffee-FANPS4EFL0",
+    "sourceImage": "https://cdn.stocksnap.io/img-thumbs/960w/espresso-coffee_FANPS4EFL0.jpg",
+    "title": "Espresso Coffee",
+    "author": "Michal Jarmoluk",
+    "license": "CC0",
+    "subject": "Dark moody close-up of a portafilter filled with ground coffee on a worn table, low key high contrast, subject centred.",
+    "crop": {
+      "width": 800,
+      "height": 600,
+      "fit": "cover",
+      "position": "centre"
+    },
+    "output": "public/photos/mono/project-5.webp"
+  },
+  {
+    "key": "mono/project-6",
+    "demo": "mono",
+    "name": "project-6",
+    "sourcePage": "https://stocksnap.io/photo/cactus-plant-BQSH5CKMHU",
+    "sourceImage": "https://cdn.stocksnap.io/img-thumbs/960w/cactus-plant_BQSH5CKMHU.jpg",
+    "title": "Cactus Plant",
+    "author": "Beauty and Fashion",
+    "license": "CC0",
+    "subject": "White potted cactus framed by black geometric chair struts against a pale wall, stark high contrast editorial still life.",
+    "crop": {
+      "width": 800,
+      "height": 600,
+      "fit": "cover",
+      "position": "centre"
+    },
+    "output": "public/photos/mono/project-6.webp"
+  },
+  {
+    "key": "mono/studio",
+    "demo": "mono",
+    "name": "studio",
+    "sourcePage": "https://stocksnap.io/photo/modern-interior-YED8JWCWVB",
+    "sourceImage": "https://cdn.stocksnap.io/img-thumbs/960w/modern-interior_YED8JWCWVB.jpg",
+    "title": "Modern Interior",
+    "author": "Matt Bango",
+    "license": "CC0",
+    "subject": "Modern loft living room with floor-to-ceiling city-view windows, portrait crop.",
+    "crop": {
+      "width": 720,
+      "height": 900,
+      "fit": "cover",
+      "position": "centre"
+    },
+    "output": "public/photos/mono/studio.webp"
+  },
+  {
+    "key": "fieldnote/featured",
+    "demo": "fieldnote",
+    "name": "featured",
+    "sourcePage": "https://stocksnap.io/photo/solar-panels-EFYB8VJXNT",
+    "sourceImage": "https://cdn.stocksnap.io/img-thumbs/960w/solar-panels_EFYB8VJXNT.jpg",
+    "title": "Solar Panels",
+    "author": "Matt Bango",
+    "license": "CC0",
+    "subject": "Solar panels on the roof of a brick house in warm low sun under a blue sky, centred.",
+    "crop": {
+      "width": 960,
+      "height": 600,
+      "fit": "cover",
+      "position": "centre"
+    },
+    "output": "public/photos/fieldnote/featured.webp"
+  },
+  {
+    "key": "fieldnote/article-solar",
+    "demo": "fieldnote",
+    "name": "article-solar",
+    "sourcePage": "https://stocksnap.io/photo/solar-panels-VZK8YEAJDO",
+    "sourceImage": "https://cdn.stocksnap.io/img-thumbs/960w/solar-panels_VZK8YEAJDO.jpg",
+    "title": "Solar Panels",
+    "author": "Matt Bango",
+    "license": "CC0",
+    "subject": "Rows of solar panels across a green hillside under a clear blue sky, centred.",
+    "crop": {
+      "width": 720,
+      "height": 480,
+      "fit": "cover",
+      "position": "centre"
+    },
+    "output": "public/photos/fieldnote/article-solar.webp"
+  },
+  {
+    "key": "fieldnote/article-heating",
+    "demo": "fieldnote",
+    "name": "article-heating",
+    "sourcePage": "https://stocksnap.io/photo/light-switch-GCFFRMA9VR",
+    "sourceImage": "https://cdn.stocksnap.io/img-thumbs/960w/light-switch_GCFFRMA9VR.jpg",
+    "title": "Light Switch",
+    "author": "Matt Bango",
+    "license": "CC0",
+    "subject": "White wall light switch on a pale wall, minimal home control, centred.",
+    "crop": {
+      "width": 720,
+      "height": 480,
+      "fit": "cover",
+      "position": "centre"
+    },
+    "output": "public/photos/fieldnote/article-heating.webp"
+  },
+  {
+    "key": "fieldnote/article-insulation",
+    "demo": "fieldnote",
+    "name": "article-insulation",
+    "sourcePage": "https://stocksnap.io/photo/house-interior-HTE9LOGFC1",
+    "sourceImage": "https://cdn.stocksnap.io/img-thumbs/960w/house-interior_HTE9LOGFC1.jpg",
+    "title": "House Interior",
+    "author": "Dahl House Design",
+    "license": "CC0",
+    "subject": "Bright renovated hallway with a glass sliding door, pale walls and wood floors, centred.",
+    "crop": {
+      "width": 720,
+      "height": 480,
+      "fit": "cover",
+      "position": "centre"
+    },
+    "output": "public/photos/fieldnote/article-insulation.webp"
+  },
+  {
+    "key": "fieldnote/article-windows",
+    "demo": "fieldnote",
+    "name": "article-windows",
+    "sourcePage": "https://stocksnap.io/photo/minimalist-interior-6HFG9L6JGC",
+    "sourceImage": "https://cdn.stocksnap.io/img-thumbs/960w/minimalist-interior_6HFG9L6JGC.jpg",
+    "title": "Minimalist Interior",
+    "author": "Travel Adventures",
+    "license": "CC0",
+    "subject": "Bright neutral living room with large windows and dining chairs, calm daylight, centred.",
+    "crop": {
+      "width": 720,
+      "height": 480,
+      "fit": "cover",
+      "position": "centre"
+    },
+    "output": "public/photos/fieldnote/article-windows.webp"
+  },
+  {
+    "key": "fieldnote/article-radiator",
+    "demo": "fieldnote",
+    "name": "article-radiator",
+    "sourcePage": "https://stocksnap.io/photo/vacation-room-YHCYOQUUSM",
+    "sourceImage": "https://cdn.stocksnap.io/img-thumbs/960w/vacation-room_YHCYOQUUSM.jpg",
+    "title": "Vacation Room",
+    "author": "Matt Bango",
+    "license": "CC0",
+    "subject": "Cozy wood-panelled room with a lit fireplace and large windows, warm home heating, centred.",
+    "crop": {
+      "width": 720,
+      "height": 480,
+      "fit": "cover",
+      "position": "centre"
+    },
+    "output": "public/photos/fieldnote/article-radiator.webp"
+  },
+  {
+    "key": "tempo/hero",
+    "demo": "tempo",
+    "name": "hero",
+    "sourcePage": "https://stocksnap.io/photo/man-workout-KZROPA98J8",
+    "sourceImage": "https://cdn.stocksnap.io/img-thumbs/960w/man-workout_KZROPA98J8.jpg",
+    "title": "Man Workout",
+    "author": "Bruce Mars",
+    "license": "CC0",
+    "subject": "Man lifting a dumbbell in a warm sunlit gym with golden light, subject right of centre.",
+    "crop": {
+      "width": 960,
+      "height": 600,
+      "fit": "cover",
+      "position": "centre"
+    },
+    "output": "public/photos/tempo/hero.webp"
+  },
+  {
+    "key": "tempo/instructor-1",
+    "demo": "tempo",
+    "name": "instructor-1",
+    "sourcePage": "https://stocksnap.io/photo/female-fitness-DM4ACEPQQK",
+    "sourceImage": "https://cdn.stocksnap.io/img-thumbs/960w/female-fitness_DM4ACEPQQK.jpg",
+    "title": "Female Fitness",
+    "author": "Unknown (StockSnap CC0)",
+    "license": "CC0",
+    "subject": "Smiling woman in sportswear sitting on outdoor concrete steps, friendly and relaxed, centred.",
+    "crop": {
+      "width": 480,
+      "height": 480,
+      "fit": "cover",
+      "position": "centre"
+    },
+    "output": "public/photos/tempo/instructor-1.webp"
+  },
+  {
+    "key": "tempo/instructor-2",
+    "demo": "tempo",
+    "name": "instructor-2",
+    "sourcePage": "https://stocksnap.io/photo/male-fitness-SZDBICWQLL",
+    "sourceImage": "https://cdn.stocksnap.io/img-thumbs/960w/male-fitness_SZDBICWQLL.jpg",
+    "title": "Male Fitness",
+    "author": "Direct Media",
+    "license": "CC0",
+    "subject": "Older man lifting dumbbells in a bright gym, upper body centred and friendly.",
+    "crop": {
+      "width": 480,
+      "height": 480,
+      "fit": "cover",
+      "position": "centre"
+    },
+    "output": "public/photos/tempo/instructor-2.webp"
+  },
+  {
+    "key": "tempo/instructor-3",
+    "demo": "tempo",
+    "name": "instructor-3",
+    "sourcePage": "https://stocksnap.io/photo/woman-fitness-G6V2RQJ5ZC",
+    "sourceImage": "https://cdn.stocksnap.io/img-thumbs/960w/woman-fitness_G6V2RQJ5ZC.jpg",
+    "title": "Woman Fitness",
+    "author": "Healthy Living",
+    "license": "CC0",
+    "subject": "Woman in athletic wear drinking water in a sunny green field, smiling, centred.",
+    "crop": {
+      "width": 480,
+      "height": 480,
+      "fit": "cover",
+      "position": "centre"
+    },
+    "output": "public/photos/tempo/instructor-3.webp"
+  },
+  {
+    "key": "tempo/class-yoga",
+    "demo": "tempo",
+    "name": "class-yoga",
+    "sourcePage": "https://stocksnap.io/photo/woman-yoga-YMOJD51565",
+    "sourceImage": "https://cdn.stocksnap.io/img-thumbs/960w/woman-yoga_YMOJD51565.jpg",
+    "title": "Woman Yoga",
+    "author": "Healthy Living",
+    "license": "CC0",
+    "subject": "Woman practising a standing yoga pose on lakeside rocks under an open bright sky, centred.",
+    "crop": {
+      "width": 720,
+      "height": 480,
+      "fit": "cover",
+      "position": "centre"
+    },
+    "output": "public/photos/tempo/class-yoga.webp"
+  },
+  {
+    "key": "tempo/class-strength",
+    "demo": "tempo",
+    "name": "class-strength",
+    "sourcePage": "https://stocksnap.io/photo/man-fitness-IKSZJJIT0B",
+    "sourceImage": "https://cdn.stocksnap.io/img-thumbs/960w/man-fitness_IKSZJJIT0B.jpg",
+    "title": "Man Fitness",
+    "author": "Direct Media",
+    "license": "CC0",
+    "subject": "Man in a red top holding a lunge stretch on outdoor stone steps, dynamic, centred.",
+    "crop": {
+      "width": 720,
+      "height": 480,
+      "fit": "cover",
+      "position": "centre"
+    },
+    "output": "public/photos/tempo/class-strength.webp"
+  },
+  {
+    "key": "atlas/nadia",
+    "demo": "atlas",
+    "name": "nadia",
+    "sourcePage": "https://stocksnap.io/photo/smiling-woman-QVQS4GSPFY",
+    "sourceImage": "https://cdn.stocksnap.io/img-thumbs/960w/smiling-woman_QVQS4GSPFY.jpg",
+    "title": "Smiling Woman",
+    "author": "Matt Moloney",
+    "license": "CC0",
+    "subject": "Smiling woman leaning on a white fence outside a house in soft daylight, subject right.",
+    "crop": {
+      "width": 240,
+      "height": 240,
+      "fit": "cover",
+      "position": "right"
+    },
+    "output": "public/photos/atlas/nadia.webp"
+  },
+  {
+    "key": "atlas/tomas",
+    "demo": "atlas",
+    "name": "tomas",
+    "sourcePage": "https://stocksnap.io/photo/male-portrait-NLX0RAPBGB",
+    "sourceImage": "https://cdn.stocksnap.io/img-thumbs/960w/male-portrait_NLX0RAPBGB.jpg",
+    "title": "Male Portrait",
+    "author": "Matt Moloney",
+    "license": "CC0",
+    "subject": "Young man in a beige shirt outdoors against dark greenery, head and shoulders centred.",
+    "crop": {
+      "width": 240,
+      "height": 240,
+      "fit": "cover",
+      "position": "centre"
+    },
+    "output": "public/photos/atlas/tomas.webp"
+  },
+  {
+    "key": "atlas/priya",
+    "demo": "atlas",
+    "name": "priya",
+    "sourcePage": "https://stocksnap.io/photo/person-smiling-QH2V8JROLS",
+    "sourceImage": "https://cdn.stocksnap.io/img-thumbs/960w/person-smiling_QH2V8JROLS.jpg",
+    "title": "Person Smiling",
+    "author": "Matt Moloney",
+    "license": "CC0",
+    "subject": "Smiling woman with long dark hair, hands near her face, close portrait centred.",
+    "crop": {
+      "width": 240,
+      "height": 240,
+      "fit": "cover",
+      "position": "centre"
+    },
+    "output": "public/photos/atlas/priya.webp"
+  },
+  {
+    "key": "relay/billing",
+    "demo": "relay",
+    "name": "billing",
+    "sourcePage": "https://stocksnap.io/photo/woman-portrait-KSXH58AKBR",
+    "sourceImage": "https://cdn.stocksnap.io/img-thumbs/960w/woman-portrait_KSXH58AKBR.jpg",
+    "title": "Woman Portrait",
+    "author": "Candace McDaniel",
+    "license": "CC0",
+    "subject": "Professional woman with short dark hair smiling against a bright blurred window, head and shoulders.",
+    "crop": {
+      "width": 240,
+      "height": 240,
+      "fit": "cover",
+      "position": "centre"
+    },
+    "output": "public/photos/relay/billing.webp"
+  },
+  {
+    "key": "relay/technical",
+    "demo": "relay",
+    "name": "technical",
+    "sourcePage": "https://stocksnap.io/photo/young-man-CACAIXFZ2V",
+    "sourceImage": "https://cdn.stocksnap.io/img-thumbs/960w/young-man_CACAIXFZ2V.jpg",
+    "title": "Young Man",
+    "author": "Kristin Hardwick",
+    "license": "CC0",
+    "subject": "Young man in a navy polo shirt standing against a brick wall, friendly, centred.",
+    "crop": {
+      "width": 240,
+      "height": 240,
+      "fit": "cover",
+      "position": "centre"
+    },
+    "output": "public/photos/relay/technical.webp"
+  },
+  {
+    "key": "relay/onboarding",
+    "demo": "relay",
+    "name": "onboarding",
+    "sourcePage": "https://stocksnap.io/photo/smiling-woman-5F32PMQCSI",
+    "sourceImage": "https://cdn.stocksnap.io/img-thumbs/960w/smiling-woman_5F32PMQCSI.jpg",
+    "title": "Smiling Woman",
+    "author": "Candace McDaniel",
+    "license": "CC0",
+    "subject": "Smiling blonde woman seated at an outdoor cafe in warm daylight, head and shoulders centred.",
+    "crop": {
+      "width": 240,
+      "height": 240,
+      "fit": "cover",
+      "position": "centre"
+    },
+    "output": "public/photos/relay/onboarding.webp"
+  }
+]

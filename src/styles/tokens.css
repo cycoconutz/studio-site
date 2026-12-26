@@ -1,0 +1,120 @@
+:root {
+  color-scheme: light;
+
+  /* Palette: light */
+  --color-bg: #F5F5F7;
+  --color-band: #FFFFFF;
+  --color-surface: #FFFFFF;
+  --color-tile: #F5F5F7;
+  --color-surface-2: #EFEFF2;
+  --color-text: #1D1D1F;
+  --color-muted: #6B6B70;
+  --color-line: #D2D2D7;
+  --color-hairline: #E5E5EA;
+  --color-line-strong: #B4B4BB;
+  --color-accent: #0071E3;
+  --color-accent-hover: #0077ED;
+  --color-accent-text: #0066CC;
+  --color-on-accent: #FFFFFF;
+  --color-focus: #0071E3;
+  --color-tint: #E6F1FF;
+  --color-fill: rgba(0, 0, 0, 0.05);
+  --color-fill-strong: rgba(0, 0, 0, 0.09);
+  --color-success: #248A3D;
+  --color-success-ring: rgba(36, 138, 61, 0.2);
+
+  /* Ink panel: stays dark in both themes */
+  --color-ink: #1D1D1F;
+  --color-ink-2: #2C2C2E;
+  --color-ink-text: #F5F5F7;
+  --color-ink-muted: #A1A1A6;
+  --color-ink-line: #3A3A3C;
+  --color-ink-accent: #2997FF;
+  --color-ink-focus: #F5F5F7;
+
+  /* Translucent materials */
+  --glass-bg: rgba(255, 255, 255, 0.72);
+  --glass-bg-strong: rgba(255, 255, 255, 0.86);
+  --glass-border: rgba(0, 0, 0, 0.08);
+  --glass-highlight: rgba(255, 255, 255, 0.7);
+  --glass-blur: 20px;
+  --glass-saturate: 180%;
+
+  /* Depth */
+  --shadow-soft: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(0, 0, 0, 0.06);
+  --shadow-raised: 0 2px 6px rgba(0, 0, 0, 0.05), 0 18px 48px rgba(0, 0, 0, 0.1);
+  --shadow-screen: 0 2px 8px rgba(0, 0, 0, 0.06), 0 30px 70px rgba(0, 0, 0, 0.14);
+  --inset-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.85);
+
+  /* Showcase bar stays dark in both themes */
+  --color-bar-bg: #1D1D1F;
+  --color-bar-line: #3A3A3C;
+  --color-bar-text: #F5F5F7;
+  --color-bar-muted: #A1A1A6;
+  --color-bar-accent: #2997FF;
+  --color-plate-bg: #FFFFFF;
+
+  /* Type: self-hosted Inter with the platform UI stack as fallback */
+  --font-display: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', 'Cascadia Mono', Consolas, monospace;
+
+  /* Layout */
+  --max-width: 1120px;
+  --max-wide: 1320px;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --radius-s: 0.75rem;
+  --radius-m: 1.25rem;
+  --radius-l: 1.75rem;
+  --radius-xl: 2.25rem;
+  --radius-pill: 999px;
+
+  --header-h: 3.5rem;
+  --focus-ring: 2px solid var(--color-focus);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --z-header: 40;
+  --z-demo-bar: 50;
+  --z-overlay: 60;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --color-bg: #000000;
+  --color-band: #0E0E10;
+  --color-surface: #1D1D1F;
+  --color-tile: #1D1D1F;
+  --color-surface-2: #2C2C2E;
+  --color-text: #F5F5F7;
+  --color-muted: #A1A1A6;
+  --color-line: #333336;
+  --color-hairline: #2C2C2E;
+  --color-line-strong: #5A5A5E;
+  --color-accent: #0071E3;
+  --color-accent-hover: #147CE5;
+  --color-accent-text: #2997FF;
+  --color-on-accent: #FFFFFF;
+  --color-focus: #2997FF;
+  --color-tint: #10243D;
+  --color-fill: rgba(255, 255, 255, 0.08);
+  --color-fill-strong: rgba(255, 255, 255, 0.14);
+  --color-success: #30D158;
+  --color-success-ring: rgba(48, 209, 88, 0.2);
+
+  --glass-bg: rgba(29, 29, 31, 0.68);
+  --glass-bg-strong: rgba(29, 29, 31, 0.88);
+  --glass-border: rgba(255, 255, 255, 0.12);
+  --glass-highlight: rgba(255, 255, 255, 0.14);
+  --shadow-soft: 0 1px 2px rgba(0, 0, 0, 0.4), 0 10px 30px rgba(0, 0, 0, 0.5);
+  --shadow-raised: 0 2px 8px rgba(0, 0, 0, 0.5), 0 24px 60px rgba(0, 0, 0, 0.6);
+  --shadow-screen: 0 2px 10px rgba(0, 0, 0, 0.5), 0 36px 90px rgba(0, 0, 0, 0.7);
+  --inset-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  --color-plate-bg: #1D1D1F;
+}
